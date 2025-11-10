@@ -1,0 +1,77 @@
+/* src/components/Dashboard.css */
+.navbar {
+  width: 100%;
+  height: 65px;
+  background: #0c2340;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 54px;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.12);
+}
+.nav-logo {
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+.nav-links button {
+  background: transparent;
+  color: #fff;
+  border: none;
+  font-size: 1.08rem;
+  margin-left: 36px;
+  cursor: pointer;
+  transition: color 0.16s;
+}
+.nav-links .logout-btn {
+  background: #e03131;
+  color: #fff;
+  border-radius: 6px;
+  padding: 8px 18px;
+  margin-left: 30px;
+}
+.nav-links button:hover, .nav-links .logout-btn:hover {
+  color: #85B8FF;
+  background: #1d3557;
+}
+
+/* Center content and watermark */
+.main-content.watermark-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 78vh;
+}
+
+.dashboard-watermark {
+  width: 500px;
+  height: auto;
+  opacity: 0.14;
+  margin-bottom: 32px;
+}
+
+.balance-btn {
+  background: #0070f3;
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 600;
+  padding: 18px 42px;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.10);
+  transition: background 0.18s, transform 0.18s;
+  outline: none;
+  cursor: pointer;
+  margin-top: 18px;
+}
+.balance-btn:hover {
+  background: #234068;
+  transform: scale(1.04);
+}
+@media (max-width: 700px) {
+  .navbar { padding: 0 14px; }
+  .dashboard-watermark { width: 95px; margin-bottom: 18px;}
+  .balance-btn { font-size: 1.05rem; padding: 11px 15px;}
+}

@@ -1,0 +1,50 @@
+/* src/App.css */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f4f7fa;
+}
+
+.finserve-logo {
+  width: 1000px;
+  height: auto;
+  margin-bottom: 100px;
+  border-radius: 16px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.10);
+}
+
+.button-container {
+  display: flex;
+  gap: 24px;
+}
+
+.home-btn {
+  min-width: 160px;
+  padding: 18px 0;
+  font-size: 24px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 500;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.10);
+  transition: background 0.18s;
+}
+
+
+.home-btn.signup {
+  background: #0070f3;   /* Visible blue */
+}
+
+
+
+.home-btn.login {
+  background: #34b233;   /* Green */
+}
+
+.home-btn:hover {
+  opacity: 0.95;
+}

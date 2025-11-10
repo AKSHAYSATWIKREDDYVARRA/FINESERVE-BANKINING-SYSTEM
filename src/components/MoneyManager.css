@@ -1,0 +1,50 @@
+.money-manager-container {
+  max-width: 410px;
+  margin: 48px auto;
+  background: #fff;
+  padding: 32px 24px;
+  border-radius: 16px;
+  box-shadow: 0 4px 22px rgba(0,0,0,0.11);
+  text-align: center;
+}
+.money-manager-container h2 {
+  color: #234068;
+  font-size: 1.6rem;
+}
+.subtitle {
+  margin-bottom: 22px;
+  color: #5577a3;
+}
+.mm-form input {
+  width: 94%;
+  margin: 7px 0;
+  padding: 11px;
+  font-size: 1.08rem;
+  background: #fafdff;
+  border-radius: 8px;
+  border: 1px solid #e0e6ed;
+}
+.mm-form button {
+  width: 70%;
+  padding: 10px;
+  font-size: 1rem;
+  background: #0070f3;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  margin: 13px 0 0 0;
+  font-weight: 600;
+  transition: background 0.15s;
+}
+.mm-form button:hover { background: #234068; }
+.mm-results { margin-top: 19px; }
+.mm-result-card {
+  background: #e9f2fe;
+  border-radius: 8px;
+  padding: 19px 12px;
+  font-size: 1.09rem;
+  color: #256acf;
+}
+.mm-num { font-weight: 700; color: #2dbd5b; }
+.mm-success { color: #2dbd5b; font-weight: 600; }
+.mm-fail { color: #ba2323; font-weight: 600; }

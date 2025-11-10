@@ -1,0 +1,24 @@
+<svg width="800" height="120" viewBox="0 0 800 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Finserve Banking System — Logo (Fixed)</title>
+  <desc id="desc">White shield icon with fintech details and the text Finserve Banking System on deep navy, scaled to avoid clipping.</desc>
+  <rect width="800" height="120" fill="#0C2340"/>
+  <!-- Icon: scaled to fit within 120px height -->
+  <g transform="translate(36,16) scale(0.56)">
+    <g stroke="white" stroke-width="4" stroke-linejoin="round" fill="none">
+      <path d="M80 0 L100 18 L120 0 L140 18 L140 68 C140 110 108 146 80 158 C52 146 20 110 20 68 L20 18 L40 0 L60 18 Z"/>
+    </g>
+    <g fill="white">
+      <rect x="60" y="40" width="40" height="30" rx="6"/>
+      <rect x="55" y="40" width="50" height="6" rx="3"/>
+      <rect x="70" y="70" width="20" height="6" rx="3"/>
+    </g>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="140" y="78"
+        font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif"
+        font-size="40"
+        font-weight="600"
+        fill="white"
+        letter-spacing="0.2">Finserve Banking System</text>
+</svg>

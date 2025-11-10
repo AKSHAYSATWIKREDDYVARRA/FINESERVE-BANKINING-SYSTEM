@@ -1,0 +1,49 @@
+/* src/components/Login.css */
+.login-form-container {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+  padding: 48px 36px;
+  min-width: 340px;
+  margin-top: 18px;
+}
+
+.login-form-container h2 {
+  text-align: center;
+  color: #234068;
+  margin-bottom: 18px;
+}
+
+.login-form-container input {
+  display: block;
+  width: 100%;
+  margin-bottom: 18px;
+  padding: 12px;
+  font-size: 18px;
+  border: 1px solid #e0e6ed;
+  border-radius: 8px;
+  background: #fafdff;
+}
+
+.login-form-container button {
+  width: 100%;
+  padding: 13px;
+  font-size: 20px;
+  background: #34b233;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+.login-form-container button:hover {
+  background: #0c2340;
+}
+
+.login-form-container p {
+  text-align: center;
+  color: #0070f3;
+  margin-top: 16px;
+  font-weight: 500;
+}

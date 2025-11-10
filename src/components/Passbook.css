@@ -1,0 +1,70 @@
+.passbook-outer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 80vh;
+}
+.passbook-profile {
+  margin-top: 48px;
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 18px rgba(0,0,0,0.08);
+  padding: 16px 36px;
+}
+.passbook-logo {
+  display: flex;
+  align-items: center;
+}
+.profile-icon {
+  font-size: 2.7rem;
+  margin-right: 20px;
+}
+.profile-title {
+  font-weight: 700;
+  color: #234068;
+  font-size: 1.21rem;
+  letter-spacing: 2px;
+}
+.profile-acc,
+.profile-branch {
+  color: #6e8aa7;
+  font-size: .92rem;
+}
+.passbook-card {
+  background: #fff;
+  border: 1.7px solid #1995f4;
+  border-radius: 12px;
+  box-shadow: 0 6px 32px rgba(0,0,0,0.08);
+  max-width: 480px;
+  min-width: 340px;
+  width: 90vw;
+  margin: 0 auto 40px auto;
+  padding: 0.7rem 2.3rem;
+  font-family: monospace;
+}
+.passbook-header-row {
+  display: grid;
+  grid-template-columns: 1.3fr 1.08fr 1.08fr 1.15fr;
+  gap: 0.6rem;
+  font-weight: 700;
+  color: #234068;
+  font-size: 1.02rem;
+  margin-bottom: 8px;
+  padding-bottom: 7px;
+  border-bottom: 1.2px solid #eaf2fc;
+}
+.passbook-table-row {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1.3fr 1.08fr 1.08fr 1.15fr;
+  gap: 0.6rem;
+  font-size: .98rem;
+  color: #203060;
+  margin-bottom: 7px;
+  background: #f7fbfe;
+  border-radius: 5px;
+  padding: 6px 0;
+}

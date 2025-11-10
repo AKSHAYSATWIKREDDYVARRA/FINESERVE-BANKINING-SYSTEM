@@ -1,0 +1,50 @@
+.refer-container {
+  background: #fff;
+  border-radius: 16px;
+  padding: 34px 18px 40px 18px;
+  max-width: 400px;
+  margin: 45px auto 38px auto;
+  box-shadow: 0 4px 22px rgba(0,0,0,0.11);
+  text-align: center;
+}
+.refer-container h2 {
+  color: #234068;
+  font-size: 1.33rem;
+  margin-bottom: 10px;
+}
+.refer-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  margin: 15px 0 14px 0;
+}
+.refer-code {
+  background: #ecf7ff;
+  padding: 12px 26px;
+  border-radius: 10px;
+  font-size: 1.13rem;
+  font-weight: 600;
+  color: #0070f3;
+  letter-spacing: 2px;
+  border: 1.1px solid #b3d4f6;
+}
+.refer-box button {
+  padding: 10px 26px;
+  border: none;
+  background: #0070f3;
+  color: #fff;
+  border-radius: 9px;
+  font-weight: 600;
+  font-size: 1.03rem;
+  cursor: pointer;
+  transition: background 0.13s;
+}
+.refer-box button:hover {
+  background: #234068;
+}
+.refer-note {
+  margin-top: 19px;
+  font-size: .94rem;
+  color: #99aac9;
+}
